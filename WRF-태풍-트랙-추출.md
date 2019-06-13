@@ -1,7 +1,9 @@
 1. 2019-06-13 create
 ***
 
-# WRF-python 설치
+# WRF-python
+* https://wrf-python.readthedocs.io/en/latest/
+
 ### 콘다로 설치
 ```
 conda create -n pywrf -c conda-forge conda wrf-python netCDF4 matplotlib basemap basemap-data-hires numpy scipy
