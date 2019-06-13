@@ -1,5 +1,3 @@
-1. 2019-06-13 create
-***
 ### 개발노트, 작업팁 등을 기록하기 위한 Github Wiki 관리법
 * github.io 개설
     * New repository에 ongrjoe.github.io 개설
