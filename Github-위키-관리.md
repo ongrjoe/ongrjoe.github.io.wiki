@@ -1,4 +1,4 @@
-###개발노트, 작업팁 등을 기록하기 위한 Github Wiki 관리법
+### 개발노트, 작업팁 등을 기록하기 위한 Github Wiki 관리법
 * github.io 개설
 ** New repository에 ongrjoe.github.io 개설
 ** README.md가 초기 페이지. (index.html을 생성시 index가 초기 페이지로 변경)
