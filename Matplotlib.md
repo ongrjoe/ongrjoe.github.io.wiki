@@ -1,7 +1,11 @@
 # Matplotlib
 
 
+## TIPS
+### 각도 기호 https://stackoverflow.com/questions/3215168/how-to-get-character-in-a-string-in-python
+
 ## Examples
+### 갤러리 https://matplotlib.org/3.1.0/gallery/index.html
 ### Plots with different scales (여러 y축)
 * https://matplotlib.org/gallery/api/two_scales.html
 ![](https://matplotlib.org/_images/sphx_glr_two_scales_001.png)
