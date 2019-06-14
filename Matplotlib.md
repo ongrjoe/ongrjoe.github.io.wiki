@@ -34,7 +34,10 @@ def ts2iso2(tlist):
 * [Arrow module for time](https://stackabuse.com/converting-strings-to-datetime-in-python/)
 
 
-
+## Constants
+## Color
+* https://matplotlib.org/examples/color/named_colors.html
+* https://datascienceschool.net/view-notebook/d0b1637803754bb083b5722c9f2209d0/ (컬러, 마커, 선스타일 등)
 
 
 
