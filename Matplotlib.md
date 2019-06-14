@@ -20,12 +20,8 @@ def dt2ts(tlist):
 def ts2dt(tlist):
     return [datetime.datetime.utcfromtimestamp(t).replace(tzinfo=datetime.timezone.utc) 
             for t in tlist]
-```
-```python
 def dt2iso(tlist):
     return [datetime.datetime.isoformat(t)[0:13] for t in tlist]    
-```
-```python
 def dt2iso2(tlist):
     return [datetime.datetime.isoformat(t) for t in tlist]    
 def iso2ts(tlist):
