@@ -1,4 +1,7 @@
 # Matplotlib
+## Basic
+* [Matplotlib 차트/플롯 그리기](http://pythonstudy.xyz/python/article/407-Matplotlib-%EC%B0%A8%ED%8A%B8-%ED%94%8C%EB%A1%AF-%EA%B7%B8%EB%A6%AC%EA%B8%B0)
+* [Python - bigdata(pandas 기초)](https://nittaku.tistory.com/117)
 
 ## Constants
 ### Color
@@ -16,7 +19,10 @@
 * https://stackoverflow.com/questions/5484922/secondary-axis-with-twinx-how-to-add-to-legend
 ### Multiple Yaxis
 * https://matplotlib.org/3.1.0/gallery/ticks_and_spines/multiple_yaxis_with_spines.html
-* 
+### tick 설정
+```
+axes.tick_params(axis='x',which='minor',direction='out',bottom=True,length=5)
+``` 
 
 
 ## Examples
