@@ -15,5 +15,30 @@
 >>> isinstance(names,list)
 True
 ```
-### list element갯수
+### list element갯수?
 * `len(list)`
+### list에서 item이 몇개 있는지?
+```python
+>>> l = ["a","b","b"]
+>>> l.count("a")
+1
+>>> l.count("b")
+2
+```
+### list에서 중복된 item이 몇개씩 있는지 전부 확인
+```python
+>>> l = ["a","b","b"]
+>>> [[x,l.count(x)] for x in set(l)]
+[['a', 1], ['b', 2]]
+>>> dict((x,l.count(x)) for x in set(l))
+{'a': 1, 'b': 2}
+```
+모듈사용
+```python
+>>> from collections import Counter
+>>> z = ['blue', 'red', 'blue', 'yellow', 'blue', 'red']
+>>> Counter(z)
+Counter({'blue': 3, 'red': 2, 'yellow': 1})
+```
+### list에서 item의 첫 index?
+* `[1,2,3,4,1].index(3)`
