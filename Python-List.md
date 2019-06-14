@@ -15,3 +15,5 @@
 >>> isinstance(names,list)
 True
 ```
+### list element갯수
+* `len(list)`
