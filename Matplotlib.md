@@ -46,8 +46,11 @@ def ts2iso2(tlist):
 * https://stackoverflow.com/questions/3215168/how-to-get-character-in-a-string-in-python
 ### X축 시간 라벨 기울이기
 * https://stackoverflow.com/questions/26700598/matplotlib-showing-x-tick-labels-overlapping-despite-best-efforts
-
-
+### 레전드에 여러변수 한번에 표시
+* https://stackoverflow.com/questions/5484922/secondary-axis-with-twinx-how-to-add-to-legend
+### Multiple Yaxis
+* https://matplotlib.org/3.1.0/gallery/ticks_and_spines/multiple_yaxis_with_spines.html
+* 
 
 
 ## Examples
