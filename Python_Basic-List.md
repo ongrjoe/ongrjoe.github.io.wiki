@@ -42,3 +42,11 @@ Counter({'blue': 3, 'red': 2, 'yellow': 1})
 ```
 ### list에서 item의 첫 index?
 * `[1,2,3,4,1].index(3)`
+### list에서 nth item만 뽑아내기
+* range 이용
+```
+>>> l = range(165)
+>>> l[0::10]
+[0, 10, 20, 30, 40, 50, 60, 70, 80, 90, 100, 110, 120, 130, 140, 150, 160]
+```
+* `(source_list[i] for i in xrange(0, len(source_list), 10))`
