@@ -1,3 +1,6 @@
+* https://wikidocs.net/16
+
+###
 * dictionary 정의
 ```
 dict = {'Name': 'Zara', 'Age': 7, 'Class': 'First'}
