@@ -9,7 +9,7 @@
 # TIPS
 ### List 인지 확인하기
 * `isinstance()`
-```
+```python
 >>> names=['micheal','terry']
 >>> isinstance(names,list)
 True
