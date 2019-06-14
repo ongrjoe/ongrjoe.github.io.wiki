@@ -1,6 +1,6 @@
 # Lectures
 * https://techreviewtips.blogspot.com/2017/10/04-01b-2.html
-
+* http://blog.naver.com/PostView.nhn?blogId=cjh226&logNo=221028320134&categoryNo=17&parentCategoryNo=0&viewDate=&currentPage=1&postListTopCurrentPage=1&from=section
 
 
 ***
