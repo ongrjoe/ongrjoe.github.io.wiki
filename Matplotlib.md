@@ -2,36 +2,6 @@
 ## 문법
 ### for loop 반복문에 사용하는 range(), enumerate(), linspace(), linrange() 함수
 * https://rfriend.tistory.com/tag/Python%20%EC%9D%BC%EC%A0%95%20%EA%B0%84%EA%B2%A9%EC%9D%98%20%EC%88%98%20%EC%83%9D%EC%84%B1%20%ED%95%A8%EC%88%98
-### 시간함수
-* epoch(1970-01-01T00부터의 초. default는 local timezone, **UTC아님**
-* ISO format (YYYY-MM-DDTHH(:MM:SS)) 에서 datetime 변수로 변환 (UTC로 셋팅)
-```python
-def iso2dt(tlist):
-    return [datetime.datetime.fromisoformat(t).replace(tzinfo=datetime.timezone.utc) 
-            for t in tlist]
-```
-* datetime 변수, timestamp, ISO format 변환
-```python
-def dt2ts(tlist):
-    return [t.timestamp() for t in tlist]
-def ts2dt(tlist):
-    return [datetime.datetime.utcfromtimestamp(t).replace(tzinfo=datetime.timezone.utc) 
-            for t in tlist]
-def dt2iso(tlist):
-    return [datetime.datetime.isoformat(t)[0:13] for t in tlist]    
-def dt2iso2(tlist):
-    return [datetime.datetime.isoformat(t) for t in tlist]    
-def iso2ts(tlist):
-    dt=iso2dt(tlist)
-    return dt2ts(dt)
-def ts2iso(tlist):
-    dt=ts2dt(tlist)
-    return dt2iso(dt)
-def ts2iso2(tlist):
-    dt=ts2dt(tlist)
-    return dt2iso2(dt)
-```
-* [Arrow module for time](https://stackabuse.com/converting-strings-to-datetime-in-python/)
 
 
 ## Constants
