@@ -1,17 +1,21 @@
+* Besttrack JSON 파일을 불러온다.
 ```python
-
-
 #Load Best Track info
 fname=fname_tjson('JTWCBEST','2017-10-16T00','2017','21','LAN')
 print(fname)
 tdict=read_tdict(fname)
+```
+* 변수 추출
+```python
 #variables
 dates=iso2ts(tdict['date'])
 press=[float(y) for y in tdict['pres']]
 winds=[float(y) for y in tdict['wind']]
 xlons=[float(y) for y in tdict['lon']]
 ylats=[float(y) for y in tdict['lat']]
-
+```
+* 기압, 바람 plot
+```python
 #plt1.fig and axes
 winsize=(8,4)
 fig=plt.figure(figsize=winsize)
@@ -36,7 +40,9 @@ ax1.plot(dates,press,'r.-')
 ax2.plot(dates,winds,'b.--')
 #plt5.show
 plt.show()
-
+```
+* 태풍 트랙 plot
+```python
 #plt1.fig and axes
 winsize=(4,6)
 fig=plt.figure(figsize=winsize)
