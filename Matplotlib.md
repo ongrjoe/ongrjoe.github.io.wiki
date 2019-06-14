@@ -1,8 +1,6 @@
 # Matplotlib
 ## 문법
 ### for loop 반복문에 사용하는 range(), enumerate(), linspace(), linrange() 함수
-
-출처: https://rfriend.tistory.com/tag/Python 일정 간격의 수 생성 함수 [R, Python 분석과 프로그래밍 (by R Friend)]
 * https://rfriend.tistory.com/tag/Python%20%EC%9D%BC%EC%A0%95%20%EA%B0%84%EA%B2%A9%EC%9D%98%20%EC%88%98%20%EC%83%9D%EC%84%B1%20%ED%95%A8%EC%88%98
 
 
