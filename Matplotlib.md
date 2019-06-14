@@ -32,6 +32,12 @@ def dt2iso2(indate):
         _out.append(datetime.datetime.isoformat(t))
     return _out
 ```
+* Arrow module for time https://stackabuse.com/converting-strings-to-datetime-in-python/
+
+
+
+
+
 
 ## TIPS
 ### 각도 기호 
