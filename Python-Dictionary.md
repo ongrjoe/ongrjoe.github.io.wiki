@@ -24,7 +24,7 @@ print "dict['Age']: ", dict['Age']
 print "dict['School']: ", dict['School']
 ```
 
-###Built-in Dictionary Functions & Methods
+### Built-in Dictionary Functions & Methods
 * `cmp(dict1, dict2)` 
 Compares elements of both dict.
  
@@ -38,7 +38,7 @@ Produces a printable string representation of a dictionary
 Returns the type of the passed variable. If passed variable is dictionary, then it would return a dictionary type.
  
 
-### Python includes following dictionary methods −
+### Python includes following dictionary methods 
 * `dict.clear()` 
 Removes all elements of dictionary dict
  
