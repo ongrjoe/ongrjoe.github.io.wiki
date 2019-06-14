@@ -1,6 +1,7 @@
 * https://wikidocs.net/16
 
-###
+***
+* https://www.tutorialspoint.com/python/python_dictionary.htm
 * dictionary 정의
 ```
 dict = {'Name': 'Zara', 'Age': 7, 'Class': 'First'}
