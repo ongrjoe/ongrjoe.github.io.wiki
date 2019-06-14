@@ -1,9 +1,15 @@
 # Matplotlib
 
 
+
 ## TIPS
 ### 각도 기호 
 * https://stackoverflow.com/questions/3215168/how-to-get-character-in-a-string-in-python
+### X축 시간 라벨 기울이기
+* https://stackoverflow.com/questions/26700598/matplotlib-showing-x-tick-labels-overlapping-despite-best-efforts
+
+
+
 
 ## Examples
 ### 갤러리 
