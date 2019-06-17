@@ -24,6 +24,9 @@ def test(*args, **kwargs):
 test(model='aaa')
 test(case='bbb')
 test(zzz='zzz')
+```
+### string으로 variable 이름 설정
+```
 aa=['test','test2']
 
 test=1
