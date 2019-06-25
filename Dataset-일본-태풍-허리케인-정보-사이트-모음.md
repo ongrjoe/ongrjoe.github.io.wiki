@@ -1,10 +1,9 @@
 - 台風データベース（JAXA/EORC）http://sharaku.eorc.jaxa.jp/TYP_DB/index_j.shtml
+- http://typhoon21.world.coocan.jp/
 
 
 
 
-
-# http://typhoon21.world.coocan.jp/links/links.html
 
 ## ＠最も充実した台風情報＠
 ###	■デジタル台風：台風画像と台風情報 ■相互リンク■
