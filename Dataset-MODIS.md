@@ -1,4 +1,4 @@
-### 5.DATASET: MODIS
+# 5.DATASET: MODIS
 ## 좌표변환 - 극지좌표 
 - MODIS의 경우 Labmert Azimuthal Equal Area (GCTP) 프로젝션으로 되어 있으며
 - 각 조각은 951x951 pixel로 되어 있으며, 05~13 조각을 합성할 경우 8551x8551 pixel로 구성된다.
