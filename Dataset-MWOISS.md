@@ -1,0 +1,14 @@
+# 5.DATASET: MWOISST
+- http://data.remss.com
+- mw : 1998~
+- mw_ir : 2002~2016
+- Mask
+    - 8: sst
+    - 0: No value
+    - 1: land
+    - 2: Ice
+- Value
+    - -5~50: sst
+    - 254: No value
+    - 255: land
+    - 252: ice
